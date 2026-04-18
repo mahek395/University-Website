@@ -4,12 +4,16 @@
   "description": "Full-stack university website",
   "main": "index.js",
   "scripts": {
-    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "dev": "node init && concurrently \"npm run server\" \"npm run client\"",
     "server": "cd backend && npm run dev",
     "client": "cd frontend && npm start",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["university", "website", "education"],
+  "keywords": [
+    "university",
+    "website",
+    "education"
+  ],
   "author": "",
   "license": "MIT"
 }
